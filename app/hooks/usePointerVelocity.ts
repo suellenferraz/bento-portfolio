@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-export type Velocity = { vx: number; vy: number }; 
+export type Velocity = { vx: number; vy: number };
 
 type Sample = { x: number; y: number; t: number };
 
