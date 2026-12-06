@@ -41,10 +41,10 @@ docs/
 
 | Guia | Para quê |
 |---|---|
-| [Como usar](docs/wiki/como-usar.md) | Rodar no computador, chamar `/bento` e trocar o conteúdo |
-| [Arquitetura](docs/wiki/arquitetura.md) | Como a página é montada, o que a checagem automática verifica e quem publica |
-| [Tasks](docs/wiki/tasks.md) | Criar uma task pelo desenvolvimento guiado pela spec (SDD) e abrir a issue |
-| [Vercel](docs/wiki/vercel.md) | Publicar o site e configurar o domínio |
+| [Como usar](https://github.com/suellenferraz/bento-portfolio/wiki/Guia-de-utilização) | Rodar no computador, chamar `/bento` e trocar o conteúdo |
+| [Arquitetura](https://github.com/suellenferraz/bento-portfolio/wiki/Arquitetura) | Como a página é montada, o que a checagem automática verifica e quem publica |
+| [Tasks](https://github.com/suellenferraz/bento-portfolio/wiki/Tasks-(SDD)) | Criar uma task pelo desenvolvimento guiado pela spec (SDD) e abrir a issue |
+| [Vercel](https://github.com/suellenferraz/bento-portfolio/wiki/Vercel-(Deploy)) | Publicar o site e configurar o domínio |
 
 Troca de texto não precisa de task. Task é para mudança que fica registrada: a branch sai da `develop` e a `main` só recebe pull request vindo da `develop`.
 
